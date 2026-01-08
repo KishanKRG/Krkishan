@@ -63,15 +63,12 @@ function Footer() {
         </div>
 
         <div className="footer-section newsletter">
-          <h4>Newsletter</h4>
-          <p>
-            Subscribe to receive updates, access to exclusive deals, and more.
-          </p>
+          
         </div>
       </div>
 
       <div className="footer-bottom">
-        <p>&copy; 2024 Fashion Store. All rights reserved.</p>
+        <p>&copy; 2025 Fashion Store. All rights reserved.</p>
         <div className="payment-methods">
           <span>Visa</span>
           <span>Mastercard</span>

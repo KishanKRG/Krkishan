@@ -12,7 +12,7 @@ import { useAuth } from "../context/AuthContext";
 library.add(faHeart, faShoppingCart, faUser, faLocationDot);
 
 function Navbar() {
-  const [searchQuery, setSearchQuery] = useState("");
+ 
   const [showDropdown, setShowDropdown] = useState(false);
   const { getCartCount } = useCart();
   const { user, isAuthenticated, logout } = useAuth();
@@ -30,18 +30,7 @@ function Navbar() {
             <img src={logo} alt="Company Logo" />
           </Link>
         </div>
-        <div className="search-bar">
-          <input
-            type="text"
-            placeholder="Search for products..."
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-          />
-        </div>
         <div className="nav-actions">
-          <button className="icon-button">
-            <FontAwesomeIcon icon={faHeart} />
-          </button>
           <Link to="/cart" className="icon-button cart-button">
             <FontAwesomeIcon icon={faShoppingCart} />
             {getCartCount() > 0 && <span className="cart-count">{getCartCount()}</span>}
